@@ -1,4 +1,4 @@
-# Set the order for gyroscope and acceleration
+# To Set the order and frequency for the gyroscope and acceleration data from ASM330LHB IMU sensor.
 
    ## 8-Bit value legend
     (4 bits for frequency) (2 bits for scale) (1 bit LPF filtering option) (last bit by default '0')
