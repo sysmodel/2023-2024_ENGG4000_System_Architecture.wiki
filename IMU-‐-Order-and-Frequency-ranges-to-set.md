@@ -1,5 +1,5 @@
-# # Set the order for gyroscope and acceleration
-   ##  //----------------------- Accelerometer --------------------------------------------
+# Set the order for gyroscope and acceleration
+   ## Accelerometer
     //For enabling Accelerometer write to REG_ACCEL_CTRL(0x10) as follows:
     //By default it is in power down mode, and scale is at +/-2g.
     
