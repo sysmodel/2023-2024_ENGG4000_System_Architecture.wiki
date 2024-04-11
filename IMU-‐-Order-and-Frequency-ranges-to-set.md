@@ -67,7 +67,7 @@
     //1.67kHz:      1000 01 0 0 - 0x84
     //----------------------------------------------------------------------------
 
-   ##Gryscope
+   ## Gyroscope
     //For enabling Gyroscope write to REG_GYRO_CTRL(0x11) as follows:
     //By default it is in 208Hz, and scale is at 500dps.
     
