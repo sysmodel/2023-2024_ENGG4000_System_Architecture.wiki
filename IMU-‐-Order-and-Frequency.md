@@ -132,6 +132,6 @@
     1.67kHz:      1000 11 0 0 - 0x8C
     ----------------------------------------------------------------------------
 
-# STMicroelectronics GitHub repo link with driver and sample c code to run with their mems adapter motherboard (STEVAL-MKI109V3) with the evaluation board.
-https://github.com/STMicroelectronics/asm330lhb-pid.git
-https://github.com/STMicroelectronics/asm330lhb-pid/tree/64dab105b84706e68a405678a4b0f10a28d7b489
+# STMicroelectronics GitHub repo
+link with driver and sample c code to run with their mems adapter motherboard (STEVAL-MKI109V3) with the evaluation board.
+-> https://github.com/STMicroelectronics/asm330lhb-pid/tree/64dab105b84706e68a405678a4b0f10a28d7b489
