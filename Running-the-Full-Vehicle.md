@@ -1,8 +1,8 @@
 This guide will explain how to download, build, and run the full system on the three BeagleBoneAI64's.
 
 All BeagleBones:
-* First, ensure that all BBAI64's have been configured to not use DHCP and they all have been assigned a static IP address. ** LINK FOR STATIC IP SETUP **
-* SSH into the BeagleBone with an external computer via USB or Ethernet. **LINK FOR USB SSH/ ETHERNET SSH**
+* First, ensure that all BBAI64's have been configured to not use DHCP and they all have been assigned a static IP address.  [Ethernet switch setup guide](https://github.com/sysmodel/SM-DSAP23-24/wiki/Setting-Up-BBAI64's-for-Ethernet-Switch) 
+* SSH into the BeagleBone with an external computer via USB or Ethernet.
 * Create a directory that will serve as a workspace and navigate to this directory.
 * Execute the following command in the terminal: "gh repo clone govindrzook/SM-DSAP23-24 -- --branch full_vehicle"
 * Then run the command "source /opt/ros/humble/setup.bash". This will allow the execution of ROS commands.
